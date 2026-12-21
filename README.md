@@ -104,6 +104,7 @@ data structures and algorithm.
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/0inary1andit/leetcodeproblems/tree/master/0002-add-two-numbers) |
+| [0024-swap-nodes-in-pairs](https://github.com/0inary1andit/leetcodeproblems/tree/master/0024-swap-nodes-in-pairs) |
 | [0486-predict-the-winner](https://github.com/0inary1andit/leetcodeproblems/tree/master/0486-predict-the-winner) |
 ## Game Theory
 |  |
@@ -132,6 +133,7 @@ data structures and algorithm.
 | ------- |
 | [0002-add-two-numbers](https://github.com/0inary1andit/leetcodeproblems/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/0inary1andit/leetcodeproblems/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0024-swap-nodes-in-pairs](https://github.com/0inary1andit/leetcodeproblems/tree/master/0024-swap-nodes-in-pairs) |
 | [0141-linked-list-cycle](https://github.com/0inary1andit/leetcodeproblems/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/0inary1andit/leetcodeproblems/tree/master/0160-intersection-of-two-linked-lists) |
 ## Floyd's Cycle Finding Algorithm
