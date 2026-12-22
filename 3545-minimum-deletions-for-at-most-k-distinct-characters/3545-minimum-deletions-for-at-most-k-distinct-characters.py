@@ -1,13 +1,6 @@
 class Solution(object):
-    def minDeletion(self, s, k):
-        """
-        :type s: str
-        :type k: int
-        :rtype: int
-        """
-        
+    def minDeletion(self,s,k):
         count=dict()
-
         removals=0
 
         for char in s:
@@ -16,25 +9,27 @@ class Solution(object):
             else:
                 count[char]+=1
 
-        distinct=len(count) 
+        distinct=len(count)
+        mylist=[0]*distinct
+
+        mylist = list(count.values())
+
+   
+
+
+        mylist.sort() 
 
         if distinct<=k:
-            return 0   
+            return 0
 
-        while distinct>k:
-            least = min(count, key=count.get)
-            removals+=count[least]
-            del count[least]
-            distinct-=1
-
-        return removals
+        for i in range(distinct-k):
+                
+                removals+=mylist[i]
 
 
-        
-            
+        return removals        
 
-
-            
+      
 
 
 
