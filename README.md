@@ -36,6 +36,7 @@ data structures and algorithm.
 | [0594-longest-harmonious-subsequence](https://github.com/0inary1andit/leetcodeproblems/tree/master/0594-longest-harmonious-subsequence) |
 | [1386-cinema-seat-allocation](https://github.com/0inary1andit/leetcodeproblems/tree/master/1386-cinema-seat-allocation) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/0inary1andit/leetcodeproblems/tree/master/3471-find-the-largest-almost-missing-integer) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/0inary1andit/leetcodeproblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/0inary1andit/leetcodeproblems/tree/master/3731-find-missing-elements) |
 ## Sliding Window
 |  |
@@ -52,11 +53,13 @@ data structures and algorithm.
 | [0594-longest-harmonious-subsequence](https://github.com/0inary1andit/leetcodeproblems/tree/master/0594-longest-harmonious-subsequence) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/0inary1andit/leetcodeproblems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/0inary1andit/leetcodeproblems/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/0inary1andit/leetcodeproblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/0inary1andit/leetcodeproblems/tree/master/3731-find-missing-elements) |
 ## Counting
 |  |
 | ------- |
 | [0594-longest-harmonious-subsequence](https://github.com/0inary1andit/leetcodeproblems/tree/master/0594-longest-harmonious-subsequence) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/0inary1andit/leetcodeproblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Search
 |  |
 | ------- |
@@ -73,6 +76,7 @@ data structures and algorithm.
 | [0091-decode-ways](https://github.com/0inary1andit/leetcodeproblems/tree/master/0091-decode-ways) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/0inary1andit/leetcodeproblems/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [1927-sum-game](https://github.com/0inary1andit/leetcodeproblems/tree/master/1927-sum-game) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/0inary1andit/leetcodeproblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -163,6 +167,7 @@ data structures and algorithm.
 | [0011-container-with-most-water](https://github.com/0inary1andit/leetcodeproblems/tree/master/0011-container-with-most-water) |
 | [1386-cinema-seat-allocation](https://github.com/0inary1andit/leetcodeproblems/tree/master/1386-cinema-seat-allocation) |
 | [1927-sum-game](https://github.com/0inary1andit/leetcodeproblems/tree/master/1927-sum-game) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/0inary1andit/leetcodeproblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String Matching
 |  |
 | ------- |
