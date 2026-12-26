@@ -23,6 +23,7 @@ data structures and algorithm.
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/0inary1andit/leetcodeproblems/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/0inary1andit/leetcodeproblems/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3731-find-missing-elements](https://github.com/0inary1andit/leetcodeproblems/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/0inary1andit/leetcodeproblems/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/0inary1andit/leetcodeproblems/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
 |  |
@@ -39,6 +40,7 @@ data structures and algorithm.
 | [3471-find-the-largest-almost-missing-integer](https://github.com/0inary1andit/leetcodeproblems/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/0inary1andit/leetcodeproblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/0inary1andit/leetcodeproblems/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/0inary1andit/leetcodeproblems/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -56,6 +58,7 @@ data structures and algorithm.
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/0inary1andit/leetcodeproblems/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/0inary1andit/leetcodeproblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/0inary1andit/leetcodeproblems/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/0inary1andit/leetcodeproblems/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -156,6 +159,7 @@ data structures and algorithm.
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/0inary1andit/leetcodeproblems/tree/master/0258-add-digits) |
+| [3842-toggle-light-bulbs](https://github.com/0inary1andit/leetcodeproblems/tree/master/3842-toggle-light-bulbs) |
 ## Number Theory
 |  |
 | ------- |
