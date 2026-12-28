@@ -25,6 +25,7 @@ data structures and algorithm.
 | [3731-find-missing-elements](https://github.com/0inary1andit/leetcodeproblems/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/0inary1andit/leetcodeproblems/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/0inary1andit/leetcodeproblems/tree/master/3875-construct-uniform-parity-array-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/0inary1andit/leetcodeproblems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -73,6 +74,7 @@ data structures and algorithm.
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/0inary1andit/leetcodeproblems/tree/master/0209-minimum-size-subarray-sum) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/0inary1andit/leetcodeproblems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
 | ------- |
