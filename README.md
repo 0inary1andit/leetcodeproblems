@@ -211,4 +211,8 @@ data structures and algorithm.
 |  |
 | ------- |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/0inary1andit/leetcodeproblems/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/0inary1andit/leetcodeproblems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
