@@ -69,6 +69,7 @@ data structures and algorithm.
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/0inary1andit/leetcodeproblems/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/0inary1andit/leetcodeproblems/tree/master/0278-first-bad-version) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/0inary1andit/leetcodeproblems/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Prefix Sum
 |  |
@@ -215,4 +216,8 @@ data structures and algorithm.
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/0inary1andit/leetcodeproblems/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/0inary1andit/leetcodeproblems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
